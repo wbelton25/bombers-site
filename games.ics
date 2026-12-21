@@ -8,8 +8,19 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+UID:trn-13701@bombers.beltonglobal.com
+DTSTAMP:20261221T204050Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bombers: Umpire Spring Training Event · Get Ready for the New Sea
+ son
+LOCATION:Concord-Charlotte-Huntersville\, NC
+DESCRIPTION:Game times not posted yet.\nhttps://playtopgunsports.com/GameT
+ imesResults.aspx?trnid=13701
+END:VEVENT
+BEGIN:VEVENT
 UID:trn-13747@bombers.beltonglobal.com
-DTSTAMP:20261216T090044Z
+DTSTAMP:20261221T204050Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Bombers: Spring (TOC) Tournament of Champions · Free Paid Berths

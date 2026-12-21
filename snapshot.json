@@ -1,6 +1,6 @@
 {
  "points": "3,300",
- "rank": "7 of 101",
+ "rank": "8 of 102",
  "official": [
   {
    "date": "08/22/2026",
@@ -146,6 +146,24 @@
   }
  ],
  "entries": [
+  {
+   "id": 13701,
+   "name": "Umpire Spring Training Event · Get Ready for the New Season",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "confirmed": false,
+   "waitlist": false,
+   "age": "10U",
+   "teams": [
+    "Bombers Softball 10U Beck",
+    "Carolina Dollys",
+    "CoulOak Black Widows - Deko",
+    "Hi-Yield'Hers 10u",
+    "Lady Swamp Foxes",
+    "Savage Sandstorm"
+   ],
+   "notes": []
+  },
   {
    "id": 13747,
    "name": "Spring (TOC) Tournament of Champions · Free Paid Berths",
@@ -533,9 +551,9 @@
    ],
    "finish": "3rd · Gold"
   },
-  "13747": {
-   "name": "Spring (TOC) Tournament of Champions · Free Paid Berths",
-   "start": "2027-04-24",
+  "13701": {
+   "name": "Umpire Spring Training Event · Get Ready for the New Season",
+   "start": "2027-02-27",
    "games": [],
    "finish": null
   }
